@@ -56,3 +56,8 @@ Responde en español preguntas sobre los datos de un hospital. Desarrollado en e
 ## Contacto
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--3661--2527-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-3661-2527)
+
+[![Email](https://img.shields.io/badge/Email-yefryastaiza%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:yefryastaiza@gmail.com)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yefry%20Esteban%20Astaiza-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yefry-esteban-astaiza-solano-40b330376)
+
