@@ -10,7 +10,7 @@ Construyo aplicaciones web con TypeScript, React, Java, PHP y C#. Me interesa qu
 |---|---|---|
 | [**Asistente IA de Gestión Hospitalaria**](https://github.com/Anamatu11/HACKATHON-HSLV-2026) | Responde preguntas en español sobre los datos de un hospital, con tablas, gráficas y alertas. Desarrollado en equipo para el reto del Hospital Susana López de Valencia, Campus Party FUP 2026. | Python · FastAPI · NL2SQL |
 | [**Belo Claro**](https://github.com/YefryAstaiza/Hackathon30x) | Prototipo móvil que muestra qué datos de un cobro del exterior están respaldados por evidencia. Desarrollado en equipo para el hackathon 30X, reto de Belo. | React 19 · TypeScript · Vite · Vitest |
-| [**SysTechPro**](https://github.com/YefryAstaiza/systechpro) | Sistema web de gestión de dispositivos tecnológicos. | Java 17 · Servlets · MySQL · Maven |
+| [**SysTechPro**](https://github.com/YefryAstaiza/systechpro) | Sistema web de gestión de dispositivos tecnológicos. Trabajo en equipo. | Java 17 · Servlets · MySQL · Maven |
 | [**N-Reinas**](https://github.com/YefryAstaiza/Interfaces-N-Reinas) | Interfaz para el problema de las N reinas, taller de inteligencia artificial hecho en pareja con Ana Maria Tulande Chantre. | HTML |
 
 ### Proyectos privados
